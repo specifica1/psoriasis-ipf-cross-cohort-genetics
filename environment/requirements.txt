@@ -1,0 +1,4 @@
+# Standalone repository helpers. Use a separate upstream environment for each external tool.
+numpy==2.5.1
+pandas==3.0.3
+scipy==1.18.1

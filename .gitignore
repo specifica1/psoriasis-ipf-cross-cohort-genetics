@@ -1,0 +1,30 @@
+# Local configuration and credentials
+paths.local.env
+*.local.env
+
+# Analysis outputs and large working files
+work/
+WORK/
+
+# R session artifacts
+.Rhistory
+.RData
+.RDataTmp
+.Rproj.user/
+*.Rproj
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor artifacts
+*.swp
+*~

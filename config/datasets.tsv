@@ -1,0 +1,5 @@
+dataset	trait	role	id	input_build	cases	controls	official_url	expected_filename	native_columns_used
+FinnGen_R12	PSORIASIS	discovery	L12_PSORIASIS	GRCh38	12760	482181	https://finngen.gitbook.io/documentation/r12/data-download	FinnGen_R12_L12_PSORIASIS.tsv.gz	#chrom,pos,ref,alt,rsids,pval,beta,sebeta,af_alt
+GBMI	IPF	discovery	GCST90399720	GRCh38	6257	947616	https://www.ebi.ac.uk/gwas/studies/GCST90399720	GCST90399720.tsv.gz	chromosome,base_pair_location,effect_allele,other_allele,beta,standard_error,effect_allele_frequency,p_value,rs_id,N_ctrl,N_case
+Stuart	PSORIASIS	external	GCST90019016	GRCh37	15967	28194	https://www.ebi.ac.uk/gwas/studies/GCST90019016	GCST90019016_buildGRCh37.tsv	chromosome,base_pair_location,effect_allele,other_allele,beta,standard_error,p_value
+Chin	IPF	external	GCST90984755	GRCh38	5159	27459	https://www.ebi.ac.uk/gwas/studies/GCST90984755	GCST90984755.tsv	chromosome,base_pair_location,effect_allele,other_allele,beta,standard_error,effect_allele_frequency,p_value

@@ -1,0 +1,19 @@
+Static-check host (2026-11-29)
+R version 4.4.1 (2024-06-14 ucrt)
+Platform: x86_64-w64-mingw32
+
+Installed package versions inspected on this host
+data.table 1.18.2.1
+coloc 5.1.0
+LAVA 0.1.0
+BEDMatrix 2.0.4
+R.utils 2.12.3
+rtracklayer 1.66.0
+GenomicRanges 1.58.0
+GenomeInfoDb 1.42.0
+IRanges 2.40.0
+BiocGenerics 0.52.0
+
+This inventory records the static-check host. Consult tools.tsv and the
+study archive for historical analysis environments. An archived external LAVA
+log records R 4.5.0, LAVA 0.1.5 and coloc 5.1.0.

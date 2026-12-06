@@ -1,0 +1,11 @@
+trait	tissue
+IPF	Adipose_Visceral_Omentum
+IPF	Heart_Atrial_Appendage
+IPF	Lung
+IPF	Nerve_Tibial
+IPF	Skin_Not_Sun_Exposed_Suprapubic
+IPF	Skin_Sun_Exposed_Lower_leg
+IPF	Thyroid
+PSORIASIS	Adipose_Visceral_Omentum
+PSORIASIS	Colon_Sigmoid
+PSORIASIS	Esophagus_Gastroesophageal_Junction

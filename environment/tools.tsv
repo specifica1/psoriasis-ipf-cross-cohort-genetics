@@ -1,0 +1,14 @@
+tool	version_or_requirement	verification_scope	upstream
+Bash	4 or newer	entry scripts assume Bash and GNU core utilities	https://www.gnu.org/software/bash/
+R	4.4.1	local parser and archived coloc prior environment	https://www.r-project.org/
+Python	3.13.14	local helper parser and dependency inventory	https://www.python.org/
+LDSC	1.0.1 (Python 2)	version recorded in archived discovery and cross-cohort logs	https://github.com/bulik/ldsc
+MiXeR	1.3	archived command family; original compiled tool and reference required	https://github.com/precimed/mixer
+LAVA	0.1.5	archived external LAVA log; static host has 0.1.0	https://github.com/josefin-werme/LAVA
+pleioFDR	MATLAB batch entry	study commit requires confirmation; invoked from external checkout	https://github.com/precimed/pleiofdr
+MATLAB	R2022b (9.13.0.2049777)	version used in local pleioFDR rerun	https://www.mathworks.com/help/matlab/
+FUMA	1.8.2	final archived Table 2, S4, and conjFDR jobs; parameter files verified	https://fuma.ctglab.nl/
+PLINK	1.9 CLI	historical exact build requires confirmation	https://www.cog-genomics.org/plink/1.9/
+GCTA	1.94.1 (Linux)	archived COJO log	https://yanglab.westlake.edu.cn/software/gcta/
+MetaXcan	SPrediXcan.py	study commit requires confirmation	https://github.com/hakyimlab/MetaXcan
+coloc	5.1.0	archived prior runs and local version inventory	https://chr1swallace.github.io/coloc/

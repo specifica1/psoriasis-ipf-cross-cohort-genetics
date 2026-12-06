@@ -1,0 +1,12 @@
+stage	parameter	value	note
+01	analysis_maf	0.01	Applied where frequency is available
+02	mhc_exclusion	chr6:25000000-35000000	Discovery input coordinates
+02	mixer_replicates	1-20	Archived replicate-specific SNP lists
+03	correction_n	136,126	GRCh37 loci, full and non-MHC
+04	fdr_nomination	0.01,0.05	Strict condFDR and conjFDR cutoffs
+04	pleiofdr_fit_maf	0.005	Archived upstream tool setting
+04	pleiofdr_exclude	6:25119106-33854733,8:7200000-12500000	GRCh37
+04	fuma	EUR,GRCh37,r2=0.6,r2_2=0.1,merge=250kb	FUMA 1.8.2 final jobs used predefined leads and disabled additional independent leads
+05	cojo	chr11:500000-2500000,p=5e-8,collinearity=0.9,diff-freq=0.2	GRCh37
+06	priors	p1=p2=1e-4,p12=1e-5	Grid p12=1e-6,5e-6,1e-5,5e-5,1e-4
+07	window	chr5:154600000-155200000	GRCh37, 1241 SNP intersection in archive
